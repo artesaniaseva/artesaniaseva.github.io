@@ -137,27 +137,6 @@ const PRODUCTS = [
     }
   },
   {
-    id: "AE-006",
-    title: "Catedral de San Marcos de Arica (Chile)",
-    category: "cuadro",
-    categoryLabel: "Cuadros y Espejos",
-    price: 12000,
-    badge: "Pieza de Colección",
-    featured: true,
-    image: "assets/images/cua_09.jpg",
-    images: [
-      "assets/images/cua_09.jpg"
-    ],
-    description: "¡Una pieza con historia! Este hermoso cuadro en relieve de cobre repujado representa la majestuosa Catedral de San Marcos de Arica, Chile.",
-    details: {
-      material: "Lámina de cobre repujado",
-      dimensions: "Alto 30 cm x Ancho 30 cm",
-      origin: "Arica, Chile",
-      stockStatus: "Disponible",
-      craftsman: "-"
-    }
-  },
-  {
     id: "AE-007",
     title: "Cerámica Andina de Pisac (Supay)",
     category: "ceramica",
